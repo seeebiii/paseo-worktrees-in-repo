@@ -1,0 +1,32 @@
+{
+  "name": "paseo-worktrees-in-repo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Paseo plugin that creates worktrees inside the repository",
+  "author": "sh cloud software GmbH",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "index.server.ts",
+    "index.client.tsx",
+    "client/",
+    "server/",
+    "shared/",
+    "!**/*.test.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.20.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}
